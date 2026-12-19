@@ -1,10 +1,6 @@
 # Olá! Eu sou o Guilherme 👋
-# Olá! Eu sou o Guilherme 
 
 ### Desenvolvedor Web | Backend
-
-@@ -32,18 +32,18 @@
-
 ---
 
 ## 💻 Sobre mim
@@ -30,7 +26,6 @@
 
 Aqui você pode encontrar alguns dos projetos que desenvolvi para colocar meus conhecimentos em prática.
 
-@@ -52,17 +52,17 @@
 
 ---
 
