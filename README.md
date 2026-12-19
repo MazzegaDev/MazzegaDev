@@ -1,5 +1,5 @@
 
-# Olá! Eu sou o Guilherme 👋
+# Olá! Eu sou o Guilherme 
 
 ### Desenvolvedor Web | Backend
 
@@ -9,7 +9,7 @@ Gosto de desenvolver projetos práticos para aplicar e aprimorar meus conhecimen
 
 ---
 
-## 🚀 Tecnologias
+## Tecnologias
 
 ### Linguagens
 
@@ -38,7 +38,7 @@ Gosto de desenvolver projetos práticos para aplicar e aprimorar meus conhecimen
 
 ---
 
-## 💻 Sobre mim
+## Sobre mim
 
 - 🔹 Foco em desenvolvimento Backend.
 - 🔹 Desenvolvimento de APIs REST.
@@ -49,7 +49,7 @@ Gosto de desenvolver projetos práticos para aplicar e aprimorar meus conhecimen
 
 ---
 
-## 📌 Projetos
+## Projetos
 
 Aqui você encontra projetos desenvolvidos para aplicar meus conhecimentos e explorar diferentes tecnologias.
 
@@ -59,7 +59,7 @@ Aqui você encontra projetos desenvolvidos para aplicar meus conhecimentos e exp
 
 ---
 
-## 📫 Contato
+## Contato
 
 <p align="left">
   <a href="mailto:mazzguilherme@gmail.com">
