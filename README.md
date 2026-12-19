@@ -71,7 +71,3 @@ Aqui você encontra projetos desenvolvidos para aplicar meus conhecimentos e exp
 </p>
 
 ---
-
-<p align="center">
-  <i>Construindo, aprendendo e evoluindo um projeto de cada vez.</i>
-</p>
